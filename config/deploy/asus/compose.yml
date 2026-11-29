@@ -43,7 +43,7 @@ services:
   # control y con DERP se cortaban decenas de veces por hora, y el 29-oct Funnel dejó de responder 1 h 34 min.
   # Puerto UDP aleatorio y socket propio, para no chocar con el Tailscale de Windows ni con prestandonos.
   ts:
-    image: tailscale/tailscale:v1.104.1
+    image: tailscale/tailscale:v1.104.7
     hostname: comunia
     network_mode: host
     restart: unless-stopped

@@ -12,12 +12,12 @@
   ],
   "dependencies": {
     "@popperjs/core": "^2.11.8",
-    "autoprefixer": "^10.4.27",
-    "bootstrap": "^5.3.8",
+    "autoprefixer": "^10.7.1",
+    "bootstrap": "^5.3.9",
     "bootstrap-icons": "^1.13.1",
     "nodemon": "^3.1.14",
-    "postcss": "^8.5.8",
-    "sass": "^1.98.0"
+    "postcss": "^8.5.34",
+    "sass": "^1.108.2"
   },
   "devDependencies": {
     "postcss-cli": "^11.0.1"
