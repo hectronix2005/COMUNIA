@@ -37,7 +37,7 @@ gem "bootsnap", require: false
 gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 # Desde image_processing 2.0 los procesadores no vienen incluidos: se declaran aquí.
 gem "mini_magick", "~> 5.4", require: false
 gem "ruby-vips", "~> 2.3", require: false
